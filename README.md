@@ -1,2 +1,2 @@
-# python-quiz-app
-A simple python quiz program
+# python game
+A simple python game program
